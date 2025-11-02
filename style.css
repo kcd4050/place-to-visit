@@ -1,0 +1,288 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap");
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  /* Applying Poppins font family */
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+}
+
+html {
+  margin: 0;
+  padding: 0;
+}
+
+#carouselExampleCaptions {
+  margin-top: 0;
+}
+
+.c-item {
+  height: 100vh;
+  min-height: 500px;
+  max-height: 960px;
+}
+
+@media (max-width: 768px) {
+  .c-item {
+    height: 70vh;
+    min-height: 400px;
+  }
+}
+
+@media (max-width: 576px) {
+  .c-item {
+    height: 60vh;
+    min-height: 350px;
+  }
+}
+
+.c-item img {
+  height: 100%;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.85);
+  border-radius: 12px;
+  padding: 25px;
+  margin-bottom: 40px;
+  color: #ffffff;
+  bottom: 20px;
+  left: 5%;
+  right: 5%;
+}
+
+@media (max-width: 768px) {
+  .carousel-caption {
+    padding: 20px;
+    margin-bottom: 20px;
+    bottom: 10px;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-caption {
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+  }
+}
+
+.carousel-caption h5 {
+  font-weight: 700;
+  font-size: 2.25rem;
+  letter-spacing: 2px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 992px) {
+  .carousel-caption h5 {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 768px) {
+  .carousel-caption h5 {
+    font-size: 1.5rem;
+    letter-spacing: 1px;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-caption h5 {
+    font-size: 1.25rem;
+  }
+}
+
+.carousel-caption p {
+  font-size: 1.1rem;
+  font-weight: 300;
+  max-height: 100px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.section-center {
+  background-color: #ffffff;
+  padding: 80px 20px;
+  text-align: center;
+  border-bottom: 1px solid #eeeeee;
+  border-top: 1px solid #eeeeee;
+}
+
+@media (max-width: 768px) {
+  .section-center {
+    padding: 60px 15px;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-center {
+    padding: 40px 15px;
+  }
+}
+
+.section-center h2 {
+  font-size: 3.2rem;
+  font-weight: 700;
+  color: #000000;
+  margin-bottom: 20px;
+  text-transform: uppercase;
+  letter-spacing: 5px;
+}
+
+@media (max-width: 992px) {
+  .section-center h2 {
+    font-size: 2.5rem;
+    letter-spacing: 4px;
+  }
+}
+
+@media (max-width: 768px) {
+  .section-center h2 {
+    font-size: 2rem;
+    letter-spacing: 3px;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-center h2 {
+    font-size: 1.5rem;
+    letter-spacing: 2px;
+  }
+}
+
+.section-center p.lead {
+  max-width: 900px;
+  margin: 0 auto;
+  color: #555555;
+  line-height: 1.8;
+  font-size: 1.25rem;
+  font-weight: 300;
+}
+
+@media (max-width: 768px) {
+  .section-center p.lead {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+}
+
+@media (max-width: 576px) {
+  .section-center p.lead {
+    font-size: 1rem;
+  }
+}
+
+.section-center::after {
+  content: "—";
+  display: block;
+  margin-top: 30px;
+  font-size: 2.5rem;
+  color: #000000;
+}
+
+.card-slider {
+  margin: 60px auto;
+  width: 95%;
+  padding: 30px 20px;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+}
+
+@media (max-width: 768px) {
+  .card-slider {
+    margin: 40px auto;
+    padding: 20px 15px;
+    width: 98%;
+  }
+}
+
+@media (max-width: 576px) {
+  .card-slider {
+    margin: 30px auto;
+    padding: 15px 10px;
+  }
+}
+
+.card-slider::-webkit-scrollbar {
+  display: none;
+}
+
+.group {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2em;
+  animation: spin 20s infinite linear;
+  padding-right: 2em;
+  /* 🛑 FIX: Removed conflicting 'transition' property which caused the snap-back */
+}
+
+.card {
+  flex: 0 0 10em;
+  height: 14em;
+  padding: 0;
+  font-size: 3rem;
+  border-radius: 10px;
+  text-align: center;
+  align-content: center;
+  background-color: #ffffff;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease; 
+}
+
+@media (max-width: 768px) {
+  .card {
+    flex: 0 0 9em;
+    height: 12em;
+  }
+}
+
+@media (max-width: 576px) {
+  .card {
+    flex: 0 0 8em;
+    height: 11em;
+  }
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+@keyframes spin {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    /* Move exactly the width of one complete group */
+    transform: translateX(calc(-10em * 7 - 2em * 7));
+  }
+}
+
+.group[aria-hidden] {
+  display: flex; 
+}
+
+/* Responsive tweaks - removed old media query as it's been replaced */
