@@ -7,7 +7,6 @@
 }
 
 body {
-  /* Applying Poppins font family */
   font-family: "Poppins", sans-serif;
   margin: 0;
   padding: 0;
@@ -227,7 +226,7 @@ html {
   gap: 2em;
   animation: spin 20s infinite linear;
   padding-right: 2em;
-  /* 🛑 FIX: Removed conflicting 'transition' property which caused the snap-back */
+
 }
 
 .card {
@@ -272,17 +271,7 @@ html {
 }
 
 @keyframes spin {
-  0% {
-    transform: translateX(0);
-  }
-  100% {
-    /* Move exactly the width of one complete group */
-    transform: translateX(calc(-10em * 7 - 2em * 7));
-  }
+  from{translate:0}
+to {translate:-100%}
 }
 
-.group[aria-hidden] {
-  display: flex; 
-}
-
-/* Responsive tweaks - removed old media query as it's been replaced */
